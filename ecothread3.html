@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoThread - Ultra-Concentrated Plant-Based Laundry Detergent</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Set default font to Inter -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc; /* light gray background */
+        }
+        /* Custom wave separator illustration */
+        .wave-separator {
+            fill: #ffffff;
+            height: 100px;
+        }
+    </style>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'ecogreen': '#059669', // emerald-600
+                        'ecoblue': '#3b82f6', // blue-500 for clean accents
+                        'ecolight': '#f0fdf4', // light green background
+                    }
+                }
+            }
+        }
+        // Simple function to simulate shopping/CTA click
+        function openShop() {
+            // Using a simple modal message instead of alert()
+            const messageBox = document.getElementById('messageBox');
+            messageBox.innerHTML = '✨ Thanks for your interest! Our product launch is coming soon.';
+            messageBox.classList.remove('hidden');
+            setTimeout(() => messageBox.classList.add('hidden'), 3000);
+        }
+    </script>
+</head>
+<body class="text-gray-800">
+
+    <!-- Notification/Message Box -->
+    <div id="messageBox" class="hidden fixed bottom-5 right-5 bg-ecogreen text-white p-4 rounded-lg shadow-xl z-50 transition duration-300">
+        <!-- Message will be inserted here -->
+    </div>
+
+    <!-- 1. Header Navigation -->
+    <header class="bg-white shadow-md sticky top-0 z-40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center h-20">
+            <!-- Logo -->
+            <a href="#" class="text-3xl font-extrabold text-ecogreen tracking-tight">
+                Eco<span class="text-gray-700">Thread</span>
+            </a>
+            <!-- Desktop Nav Links -->
+            <nav class="hidden md:flex space-x-8">
+                <a href="#features" class="text-gray-600 hover:text-ecogreen transition duration-150">Features</a>
+                <!-- Updated link to point to the new Founders section -->
+                <a href="#founders" class="text-gray-600 hover:text-ecogreen transition duration-150">Our Founders</a>
+                <!-- The shop link is removed from navigation since the pricing section was removed -->
+            </nav>
+            <!-- CTA Button -->
+            <button onclick="openShop()" class="hidden md:inline-flex items-center justify-center px-4 py-2 border border-transparent text-sm font-medium rounded-full text-white bg-ecogreen hover:bg-emerald-700 transition duration-150 shadow-lg">
+                Stay Updated
+            </button>
+            <!-- Mobile Menu Button (Hamburger) - Non-functional for this single-file mandate but good practice -->
+            <button class="md:hidden p-2 text-gray-600 hover:text-ecogreen focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- 2. Simple Logo & Tagline Hero Section -->
+        <section class="pt-24 pb-24 bg-ecolight flex items-center justify-center min-h-[40vh] md:min-h-[50vh] overflow-hidden">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <!-- Logo (Larger size for impact) -->
+                <a href="#" class="text-6xl md:text-8xl font-extrabold text-ecogreen tracking-tight block">
+                    Eco<span class="text-gray-700">Thread</span>
+                </a>
+                <!-- Tagline -->
+                <p class="mt-8 text-2xl md:text-3xl text-gray-600 font-light italic max-w-xl mx-auto">
+                    Every thread tells a story.
+                </p>
+            </div>
+        </section>
+
+        <!-- 3. Key Features Section (Now section 3) -->
+        <section id="features" class="py-20 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-4xl font-bold text-center text-gray-900 mb-4">Why Choose EcoThread?</h2>
+                <p class="text-xl text-center text-gray-600 mb-16 max-w-3xl mx-auto">Superior cleaning power meets radical environmental responsibility.</p>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                    <!-- Feature 1: Plant-Derived -->
+                    <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 border border-gray-100">
+                        <div class="flex items-center justify-center w-12 h-12 mb-4 rounded-full bg-green-100 text-ecogreen">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 0 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>
+                        </div>
+                        <h3 class="text-2xl font-semibold text-gray-900 mb-3">100% Plant-Based</h3>
+                        <p class="text-gray-600">Formulated with naturally derived enzymes and gentle surfactants. Free from harsh chemicals, dyes, and synthetic fragrances. Safe for sensitive skin.</p>
+                    </div>
+
+                    <!-- Feature 2: Ultra-Concentrated -->
+                    <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 border border-gray-100">
+                        <div class="flex items-center justify-center w-12 h-12 mb-4 rounded-full bg-blue-100 text-ecoblue">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor"><path d="M18.78 17.51a.75.75 0 0 0 0-1.06l-4.22-4.22a.75.75 0 0 0-1.06 0L9.28 15.35a.75.75 0 0 0 0 1.06l1.96 1.96 3.61 3.61a.75.75 0 0 0 1.06 0l2.87-2.87zM5 4.5a.5.5 0 0 1 .5-.5h13a.5.5 0 0 1 0 1h-13a.5.5 0 0 1-.5-.5zM5 8a.5.5 0 0 1 .5-.5h13a.5.5 0 0 1 0 1h-13A.5.5 0 0 1 5 8zM5 11.5a.5.5 0 0 1 .5-.5h4a.5.5 0 0 1 0 1h-4a.5.5 0 0 1-.5-.5z"/></svg>
+                        </div>
+                        <h3 class="text-2xl font-semibold text-gray-900 mb-3">Ultra-Concentrated</h3>
+                        <p class="text-gray-600">A little goes a long way. Our hyper-concentrated formula means less water, smaller bottles, and a significant reduction in shipping emissions.</p>
+                    </div>
+
+                    <!-- Feature 3: Zero Waste Packaging -->
+                    <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 border border-gray-100">
+                        <div class="flex items-center justify-center w-12 h-12 mb-4 rounded-full bg-ecogreen text-white">
+                             <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor"><path d="M5.5 5.5A.5.5 0 0 1 6 5h12a.5.5 0 0 1 .5.5v12a.5.5 0 0 1-.5.5H6a.5.5 0 0 1-.5-.5v-12zM7 10.5a.5.5 0 0 0 .5.5h2a.5.5 0 0 0 0-1h-2a.5.5 0 0 0-.5.5zm.5 2a.5.5 0 0 0 0 1h9a.5.5 0 0 0 0-1h-9zm0 3a.5.5 0 0 0 0 1h9a.5.5 0 0 0 0-1h-9zM15.5 5.5a.5.5 0 0 0 0 1h2a.5.5 0 0 0 0-1h-2zM6 19h12v-2H6v2z"/></svg>
+                        </div>
+                        <h3 class="text-2xl font-semibold text-gray-900 mb-3">Refill & Recycle</h3>
+                        <p class="text-gray-600">Shipped in 100% post-consumer recycled (PCR) plastic bottles. Purchase our bulk refill pouches and eliminate single-use plastic entirely.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. How It Works / Usage -->
+        <section class="py-20 bg-ecolight">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h2 class="text-4xl font-bold text-gray-900 mb-12">Just One Cap. Amazing Results.</h2>
+                <!-- Steps Layout -->
+                <div class="flex flex-col md:flex-row justify-center gap-10">
+
+                    <!-- Step 1 -->
+                    <div class="flex flex-col items-center">
+                        <div class="w-16 h-16 bg-white border-4 border-ecoblue text-ecoblue font-extrabold text-3xl rounded-full flex items-center justify-center shadow-lg mb-4">1</div>
+                        <h4 class="text-xl font-semibold mb-2">Measure</h4>
+                        <p class="text-gray-600 max-w-xs">Use the cap to measure just one ounce of EcoThread for a standard load.</p>
+                    </div>
+
+                    <!-- Arrow Separator (Desktop) -->
+                    <div class="hidden md:flex items-center justify-center pt-8">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-8 h-8 text-ecogreen" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" /></svg>
+                    </div>
+                    <!-- Separator (Mobile) -->
+                    <div class="md:hidden border-l border-ecogreen h-12 mx-auto"></div>
+
+                    <!-- Step 2 -->
+                    <div class="flex flex-col items-center">
+                        <div class="w-16 h-16 bg-white border-4 border-ecoblue text-ecoblue font-extrabold text-3xl rounded-full flex items-center justify-center shadow-lg mb-4">2</div>
+                        <h4 class="text-xl font-semibold mb-2">Wash</h4>
+                        <p class="text-gray-600 max-w-xs">Add directly to your machine's dispenser. Effective in hot or cold water, HE or standard machines.</p>
+                    </div>
+
+                    <!-- Arrow Separator (Desktop) -->
+                    <div class="hidden md:flex items-center justify-center pt-8">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-8 h-8 text-ecogreen" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" /></svg>
+                    </div>
+                    <!-- Separator (Mobile) -->
+                    <div class="md:hidden border-l border-ecogreen h-12 mx-auto"></div>
+
+                    <!-- Step 3 -->
+                    <div class="flex flex-col items-center">
+                        <div class="w-16 h-16 bg-white border-4 border-ecoblue text-ecoblue font-extrabold text-3xl rounded-full flex items-center justify-center shadow-lg mb-4">3</div>
+                        <h4 class="text-xl font-semibold mb-2">Enjoy</h4>
+                        <p class="text-gray-600 max-w-xs">Experience fresh, residue-free clothes without the environmental guilt. Zero compromise on cleanliness.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Meet Our Founders -->
+        <section id="founders" class="py-20 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <!-- Updated: Removed descriptive paragraph, increased margin-bottom on title -->
+                <h2 class="text-4xl font-bold text-center text-gray-900 mb-16">Meet Our Founders</h2>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                    <!-- Founder 1: Shivansh (Simplified) -->
+                    <div class="bg-ecolight p-8 rounded-xl shadow-lg text-center">
+                        <!-- Placeholder Image with initial S -->
+                        <img class="w-32 h-32 rounded-full mx-auto mb-6 object-cover border-4 border-ecogreen" src="https://placehold.co/128x128/059669/ffffff?text=S" onerror="this.onerror=null;this.src='https://placehold.co/128x128/059669/ffffff?text=S';" alt="Shivansh Founder">
+                        <h3 class="text-2xl font-semibold text-gray-900 mb-2">Shivansh</h3>
+                    </div>
+
+                    <!-- Founder 2: Adam (Simplified) -->
+                    <div class="bg-ecolight p-8 rounded-xl shadow-lg text-center">
+                        <!-- Placeholder Image with initial A -->
+                        <img class="w-32 h-32 rounded-full mx-auto mb-6 object-cover border-4 border-ecogreen" src="https://placehold.co/128x128/059669/ffffff?text=A" onerror="this.onerror=null;this.src='https://placehold.co/128x128/059669/ffffff?text=A';" alt="Adam Founder">
+                        <h3 class="text-2xl font-semibold text-gray-900 mb-2">Adam</h3>
+                    </div>
+
+                    <!-- Founder 3: Aman (Simplified) -->
+                    <div class="bg-ecolight p-8 rounded-xl shadow-lg text-center">
+                        <!-- Placeholder Image with initial A -->
+                        <img class="w-32 h-32 rounded-full mx-auto mb-6 object-cover border-4 border-ecogreen" src="https://placehold.co/128x128/059669/ffffff?text=A" onerror="this.onerror=null;this.src='https://placehold.co/128x128/059669/ffffff?text=A';" alt="Aman Founder">
+                        <h3 class="text-2xl font-semibold text-gray-900 mb-2">Aman</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Placeholder for former CTA/Pricing section. Removed to comply with request. -->
+
+    </main>
+
+    <!-- 7. Footer -->
+    <footer class="bg-gray-800 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                <!-- Branding -->
+                <div>
+                    <h3 class="text-2xl font-extrabold text-ecogreen mb-4">EcoThread</h3>
+                    <!-- UPDATED TAGLINE HERE -->
+                    <p class="text-sm text-gray-400">Every thread tells a story.</p>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4 text-white">Company</h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="#founders" class="hover:text-ecogreen transition">About Us</a></li>
+                        <li><a href="#" class="hover:text-ecogreen transition">Sustainability Report</a></li>
+                        <li><a href="#" class="hover:text-ecogreen transition">FAQ</a></li>
+                    </ul>
+                </div>
+
+                <!-- Support -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4 text-white">Support</h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="#" class="hover:text-ecogreen transition">Shipping</a></li>
+                        <li><a href="#" class="hover:text-ecogreen transition">Returns</a></li>
+                        <!-- Contact link updated to include the email address -->
+                        <li><a href="mailto:ecothread3@gmail.com" class="hover:text-ecogreen transition">ecothread3@gmail.com</a></li>
+                    </ul>
+                </div>
+
+                <!-- Social -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4 text-white">Connect</h4>
+                    <div class="flex space-x-4">
+                        <!-- Placeholder Icons -->
+                        <a href="#" class="text-gray-400 hover:text-ecogreen transition">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.013 4.85.071l.654.032c.57.027.917.11 1.23.238.41.16.745.372 1.087.714.342.342.554.677.714 1.087.128.313.211.66.238 1.23l.032.654c.058 1.266.071 1.646.071 4.85s-.013 3.584-.071 4.85l-.032.654c-.027.57-.11.917-.238 1.23-.16.41-.372.745-.714 1.087-.342.342-.677.554-1.087.714-.313.128-.66.211-1.23.238l-.654.032c-1.266.058-1.646.071-4.85.071s-3.584-.013-4.85-.071l-.654-.032c-.57-.027-.917-.11-1.23-.238-.41-.16-.745-.372-1.087-.714-.342-.342-.554-.677-.714-1.087-.128-.313-.211-.66-.238-1.23l-.032-.654c-.058-1.266-.071-1.646-.071-4.85s.013-3.584.071-4.85l.032-.654c.027-.57.11-.917.238-1.23.16-.41.372-.745.714-1.087.342-.342.677-.554 1.087-.714.313-.128.66-.211 1.23-.238l.654-.032c1.266-.058 1.646-.071 4.85-.071zm0-2c-3.732 0-4.143.014-5.263.064-.93.045-1.424.162-1.895.346-.467.185-.852.42-.852.42s-.417.385-.852.82c-.435.435-.82.852-.82.852-.184.471-.301.965-.346 1.895-.05 1.12-.064 1.531-.064 5.263s.014 4.143.064 5.263c.045.93.162 1.424.346 1.895.185.467.42.852.42.852s.385.417.82.852c.435.435.82.852.82.82.471.184.965.301 1.895.346 1.12.05 1.531.064 5.263.064s4.143-.014 5.263-.064c.93-.045 1.424-.162 1.895-.346.467-.185.852-.42.852-.42s-.385-.417-.82-.82c-.435-.435-.852-.82-.852-.82-.471-.184-.965-.301-1.895-.346-1.12-.05-1.531-.064-5.263-.064zM12 6.865c-2.81 0-5.135 2.325-5.135 5.135s2.325 5.135 5.135 5.135 5.135-2.325 5.135-5.135-2.325-5.135-5.135-5.135zm0 8.47c-1.865 0-3.375-1.51-3.375-3.375s1.51-3.375 3.375-3.375 3.375 1.51 3.375 3.375-1.51 3.375-3.375 3.375z"/></svg>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-ecogreen transition">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.529-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-8 pt-6 border-t border-gray-700 text-center text-sm text-gray-500">
+                &copy; <span id="year"></span> EcoThread. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Set current year in the footer
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
